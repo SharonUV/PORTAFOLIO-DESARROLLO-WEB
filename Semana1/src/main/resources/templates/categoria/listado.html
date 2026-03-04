@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity6">
+
+<head th:replace="~{general/fragmentos :: head}">
+    <title>TechShop</title>
+</head>
+
+<body>
+
+    <header th:replace="~{general/fragmentos :: header}"></header>
+
+    <section th:replace="~{categorias/fragmentos :: agregar}"></section>
+
+    <section th:replace="~{categorias/fragmentos :: listado}"></section>
+    
+    <section th:replace="~{categoria/fragmentos :: confirmaEliminar}"/>
+    <section th:replace="~{general/fragmentos :: mostrarToast}"/>
+
+    <footer th:replace="~{general/fragmentos :: footer}"></footer>
+
+</body>
+</html>
+
+<!-- linea 1 a 21, semana 3 filmina 21-->
+<!-- linea 18 y 19, agregadas semana 4 filmina 20-->
